@@ -15,6 +15,12 @@ Help one person find a competition and check their own athlete's entry. Read onl
    - Click the name for the address, meet type and organizer's notes.
 3. **Entry list:** the **Entry List** button beside a meet on that list. Columns include name, club, weight class and **Entry Total (kg)**. Not every meet has one: if there is no button, say so and point to the organizer's notes or the coaches.
 
+## Where entries are taken
+
+- **Local meets** (such as Bar Wars, Marin Open and Menlo Open): the California North Central WSO website, https://canorthcentralwso.org. It has its own account, separate from USA Weightlifting, and offers "I am registering my child". The meet can show on USA Weightlifting's list with no **Enter Now** button and no entry list.
+- **National meets:** the athlete's USA Weightlifting account.
+- The **Registration** link beside the meet on https://www.fortifiedstrength.org/events goes to the right place. Either way the athlete needs a current USA Weightlifting membership. The person creates accounts and signs in themselves.
+
 ## How to read the pages
 
 - No sign-in is needed. Do not ask the person to sign in for this.
@@ -33,4 +39,4 @@ The entry total is the best snatch plus best clean & jerk the athlete expects, i
 - Do not work around a site that declines your request. Ask the person to open the page themselves.
 - Do not use a relay or proxy service, or guess at web addresses, to read a page that will not load. Tell the person which page to open and what to click.
 
-Page layout last checked December 22, 2026.
+Page layout last checked December 24, 2026.

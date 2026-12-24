@@ -9,7 +9,7 @@ Help one person find their own athlete's results. Read only.
 
 ## Before you start
 
-Ask for the athlete's name as registered with USA Weightlifting, and the name or month of their last meet. If they do not know the meet, ask the coaches (coaches@fortifiedstrength.org) rather than searching meet after meet.
+Ask for the athlete's name as registered with USA Weightlifting, and the name or month of their last meet. If they do not know the meet, use the rankings page below rather than searching meet after meet.
 
 ## Steps
 
@@ -20,6 +20,20 @@ Ask for the athlete's name as registered with USA Weightlifting, and the name or
 5. Read **Best Snatch**, **Best C&J** and **Total**. All are kilograms. Total is the last column.
 
 The athlete can appear more than once when one meet ran several events. Say which row you used.
+
+## Without the meet
+
+1. Open https://usaweightlifting.sport80.com/public/rankings/all
+2. Choose the dates and the weight class the athlete lifted in. A weight class is required. Classes no longer in use are marked (Inactive).
+3. Search the athlete's name, open the row's menu (three dots) and choose **View**. It lists every meet: date, category, body weight, each attempt, best snatch, best C&J and total.
+
+If the name does not appear, try another year or weight class, then ask the coaches (coaches@fortifiedstrength.org). No result does not prove they never competed.
+
+## Reading an old result
+
+- A minus sign is a missed attempt. Do not add it in.
+- A total of 0 means all three tries at one lift were missed. Use an earlier meet, or ask the coaches.
+- Do not carry a weight category over. The classes changed on August 1, 2026, and age groups go by year of birth, so the group may change on January 1.
 
 ## How to read the pages
 
@@ -39,4 +53,4 @@ Give the total with its meet and date. Ask the coaches instead when there is no 
 - Do not work around a site that declines your request. Ask the person to open the page themselves.
 - Do not use a relay or proxy service, or guess at web addresses, to read a page that will not load. Tell the person which page to open and what to click.
 
-Page layout last checked December 22, 2026.
+Page layout last checked December 24, 2026.
