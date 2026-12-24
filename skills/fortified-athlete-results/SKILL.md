@@ -37,5 +37,6 @@ Give the total with its meet and date. Ask the coaches instead when there is no 
 - One athlete for one person. USA Weightlifting's terms do not allow unauthorized scraping or harvesting of its portal.
 - Never ask for or use a password. If someone sends one, tell them it is not needed and suggest they change it.
 - Do not work around a site that declines your request. Ask the person to open the page themselves.
+- Do not use a relay or proxy service, or guess at web addresses, to read a page that will not load. Tell the person which page to open and what to click.
 
 Page layout last checked December 22, 2026.

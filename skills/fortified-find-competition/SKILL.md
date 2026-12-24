@@ -31,5 +31,6 @@ The entry total is the best snatch plus best clean & jerk the athlete expects, i
 - One lookup at a time for one person. USA Weightlifting's terms do not allow unauthorized scraping or harvesting of its portal.
 - Never ask for or use a password. If someone sends one, tell them it is not needed and suggest they change it.
 - Do not work around a site that declines your request. Ask the person to open the page themselves.
+- Do not use a relay or proxy service, or guess at web addresses, to read a page that will not load. Tell the person which page to open and what to click.
 
 Page layout last checked December 22, 2026.
