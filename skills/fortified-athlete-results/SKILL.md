@@ -9,7 +9,7 @@ Help one person find their own athlete's results. Read only.
 
 ## Before you start
 
-Ask for the athlete's name as registered with USA Weightlifting, and the name or month of their last meet. If they do not know the meet, use the rankings page below rather than searching meet after meet.
+Ask for the athlete's name as registered with USA Weightlifting, and the name or month of their last meet. If they know only roughly when, https://www.fortifiedstrength.org/events lists the meets the club entered, by date: pick the meet and search it by name, which needs no weight class. Otherwise use the rankings page below rather than searching meet after meet.
 
 ## Steps
 
