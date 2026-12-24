@@ -19,7 +19,7 @@ Help one person find a competition and check their own athlete's entry. Read onl
 
 - **Local meets** (such as Bar Wars, Marin Open and Menlo Open): the California North Central WSO website, https://canorthcentralwso.org. It has its own account, separate from USA Weightlifting, and offers "I am registering my child". The meet can show on USA Weightlifting's list with no **Enter Now** button and no entry list.
 - **National meets:** the athlete's USA Weightlifting account.
-- The **Registration** link beside the meet on https://www.fortifiedstrength.org/events goes to the right place. Either way the athlete needs a current USA Weightlifting membership. The person creates accounts and signs in themselves.
+- The meet's link on https://www.fortifiedstrength.org/events (often labeled **Registration**) goes to the meet's own page. If a meet has no link there, ask the coaches (coaches@fortifiedstrength.org). Either way the athlete needs a current USA Weightlifting membership. The person creates accounts and signs in themselves.
 
 ## How to read the pages
 

@@ -32,7 +32,7 @@ If the name does not appear, try another year or weight class, then ask the coac
 ## Reading an old result
 
 - A minus sign is a missed attempt. Do not add it in.
-- A total of 0 means all three tries at one lift were missed. Use an earlier meet, or ask the coaches.
+- A total of 0 usually means all three tries at one lift were missed. Use an earlier meet, or ask the coaches.
 - Do not carry a weight category over. The classes changed on August 1, 2026, and age groups go by year of birth, so the group may change on January 1.
 
 ## How to read the pages
