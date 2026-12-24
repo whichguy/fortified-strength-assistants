@@ -15,7 +15,7 @@ Ask for the athlete's name as registered with USA Weightlifting, and the name or
 
 1. Open https://usaweightlifting.sport80.com/public/rankings/results
 2. The list shows only the current year's meets. Check which year the meet was in. For an earlier year, open the filter button and set both **Date Range Start** and **Date Range End**. Removing both leaves the list empty.
-3. Search the meet's name. Open its menu (three dots) and choose **View**.
+3. Search the meet's name; if nothing matches, search fewer words of it (a name on the club's events page may be longer than USA Weightlifting's). Open its menu (three dots) and choose **View**.
 4. Search the athlete's name in the results.
 5. Read **Best Snatch**, **Best C&J** and **Total**. All are kilograms. Total is the last column.
 
